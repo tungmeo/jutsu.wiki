@@ -38,7 +38,7 @@ Click vào biểu tượng hình vuông (mặt rubic) ở góc phải phía trê
 
 #### Bước 4: Tạo Google Docs từ giao diện Google Drive.
 
-Bấm **New** ở góc trái trên, chọn **Google Docs**. Yeah, màn hình soạn thảo văn bản quen thuộc đã sẵn sàng.
+Bấm **New** ở góc trái trên, chọn **Google Docs**. Yeah, màn hình soạn thảo văn bản quen thuộc sẽ sẵn sàng trước mắt bạn.
 
 ![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/google_docs/googledoc_new_gdoc.png)
 
@@ -46,11 +46,15 @@ Bấm **New** ở góc trái trên, chọn **Google Docs**. Yeah, màn hình so�
 
 Phần này là chuyên môn của bạn, hãy trổ tài. Giao diện soạn thảo theo tôi là gần gũi, chỉ có phần tiêu đề văn bản ở góc trái có vẻ khác với các phần mềm soạn thảo truyền thống, bạn đặt tên văn bản ở đó.
 
+![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/google_docs/googledoc_soan_thao.png)
+
 ## 3. Trích xuất ra file văn bản, download về máy tính.
 
 Bấm chọn **File** ở menu chính, chọn **Download as**. Sau đó chọn định dạng bạn muốn trích xuất và download. Phần này tất nhiên hỗ trợ các định dạng phổ biến như docx (Word) hay PDF.
 
 Chú ý: Nếu bạn trích xuất để gửi cho người khác, theo tôi nên chọn PDF, định dạng này hiển thị cùng một format cho dù người nhận mở nó bằng bất cứ phần mềm nào. Nếu bạn muốn người nhận có thể chỉnh sửa văn bản, tốt hơn nên sử dụng chức năng chia sẻ ở dưới đây.
+
+![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/google_docs/googledoc_menu_file_downloadas.png)
 
 ## 4. Chức năng chia sẻ
 
@@ -68,6 +72,8 @@ Có hai kiểu chia sẻ chính: chia sẻ với một số người bạn chỉ
 
 Từ giao diện chia sẻ, nhập vào một hoặc nhiều email của người bạn muốn chia sẻ. Họ sẽ nhận được email chứa đường link để mở được văn bản Google Doc của bạn.
 
+![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/google_docs/googledoc_chiase_banbe.png)
+
 #### Phân quyền cho người được chia sẻ
 
 Ngay bên phải ô nhập email là tùy chọn phân quyền. Có 3 tùy chọn:
@@ -78,6 +84,8 @@ Ngay bên phải ô nhập email là tùy chọn phân quyền. Có 3 tùy chọ
 
  - Người được chia sẻ **chỉ có thể đọc văn bản** (Can view). Tùy chọn này thường dùng để share quyền đọc, người được chia sẻ cũng dùng Google Doc để đọc nên format văn bản sẽ giống hệt với format hiển thị trên máy tính của bạn.
 
+![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/google_docs/googledoc_chiase_phanquyen.png)
+
 ### 4.2. Chia sẻ công khai
 
 #### Chia sẻ
@@ -86,17 +94,23 @@ Từ giao diện chia sẻ, bấm **Get sharable link** ở góc phải. Đườ
 
 Phần phía dưới vẫn hỗ trợ bạn thêm email của bạn bè, họ sẽ nhận được email chứa đường link chia sẻ nếu bạn chốt chọn cách chia sẻ trong form hiển thị.
 
+![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/google_docs/googledoc_chiase_congkhai.png)
+
 #### Phân quyền cho người được chia sẻ
 
 Trong giao diện chia sẻ công khai, cột đầu tiên ở phần link chia sẻ chính là tùy chọn phân quyền. Tôi đã nhắc tới các tùy chọn phân quyền này [ở trên](https://github.com/tungmeo/jutsu/wiki/Google-docs#ph%C3%A2n-quy%E1%BB%81n-cho-ng%C6%B0%E1%BB%9Di-%C4%91%C6%B0%E1%BB%A3c-chia-s%E1%BA%BB): Người được chia sẻ (hoặc vào đường link chia sẻ) có thể **Chỉnh sửa**, **Góp ý** hay **Chỉ đọc** - tùy theo bạn cài đặt.
+
+![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/google_docs/googledoc_chiase_congkhai_phanquyen.png)
 
 Phần phía dưới ô nhập email cũng có phần phân quyền như ở trên. Phần này có ý nghĩa là những người có email được chỉ định có thể được phân quyền khác biệt so với những người được chia sẻ qua đường link.
 
 Ví dụ. Văn bản của tôi chia sẻ công khai ở dạng [đường link này](https://docs.google.com/document/d/15agTOD5jjCF8n_xeUvz1XeyFLFY9SeQcjrYDp4QiGqY/edit?usp=sharing). Click vào đi, bạn sẽ **chỉ đọc** mà không làm gì khác được, còn người sở hữu email nhi@email.com thì có quyền **chỉnh sửa** văn bản của tôi.
 
-#### 
+![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/google_docs/googledoc_chiasecongkhai_onlynhi.png)
 
-Tóm lại, chức năng chia sẻ giúp mọi người có thể xem văn bản của bạn, và bạn có thể cho phép cụ thể những ai có thể góp ý hay chỉnh sửa văn bản của mình. Tất cả trên một nguồn và format duy nhất của Google Doc.
+
+
+**Tóm lại**, chức năng chia sẻ giúp mọi người có thể xem văn bản của bạn, và bạn có thể cho phép cụ thể những ai có thể góp ý hay chỉnh sửa văn bản của mình. Tất cả trên một nguồn và format duy nhất của Google Doc.
 
 ## 5. Chức năng góp ý (comment) văn bản
 
@@ -122,13 +136,20 @@ Có hai dạng góp ý bạn có thể làm:
 
 **Bạn** (người góp ý): Bôi đen phần muốn góp ý, bấm chọn biểu tượng Comment xuất hiện ở bên phải (1). Một ô ghi lời góp ý hiện ra. Bạn để lại góp ý của mình (2).
 
-**Tôi** (sở hữu văn bản): Nhận được email thông báo bạn đã góp ý. Click mở văn bản từ link thông báo, hội thoại góp ý trên mở ra và tôi có thể trả lời bạn (3).
+![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/google_docs/googledoc_gopy_comment.png)
+
+![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/google_docs/googledoc_gopy_addcmt.png)
+
+
+**Tôi** (sở hữu văn bản): Nhận được email thông báo bạn đã góp ý. Click mở văn bản từ link thông báo, hội thoại góp ý trên mở ra và tôi có thể trả lời bạn (3). (Xem ảnh phía dưới)
 
 **Bạn**: Nếu bạn đang mở văn bản đó thì sẽ nhìn thấy trả lời của tôi luôn, như một công cụ chat. Bạn vào văn bản bất cứ lúc nào, tiếp tục góp ý và thảo luận. (Nếu tôi mờ bạn chỉnh sửa qua email, bạn sẽ nhận được email mỗi lần tôi trả lời comment của bạn).
 
 ...
 
-**Cuối dùng**. Tôi sau khi chỉnh sửa văn bản theo thảo luận (4), tôi click vào nút Resolve để thông báo là đã giải quyết xong góp ý của bạn (5).
+**Cuối dùng**. Tôi sau khi chỉnh sửa văn bản theo thảo luận (4), tôi click vào nút Resolve để thông báo là đã giải quyết xong góp ý của bạn (5). Trong ảnh là tôi thêm tên của em bé như được góp ý.
+
+![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/google_docs/googledoc_gopy_repcmt.png)
 
 #### 5.2. Bạn gợi ý trực tiếp hình thức chỉnh sửa
 
@@ -136,21 +157,27 @@ Có hai dạng góp ý bạn có thể làm:
 
 (Tuy cửa sổ vẫn hiển thị phần bạn chỉnh sửa, nhưng văn bản gốc vẫn nguyên vẹn cho tới khi người sở hữu chấp nhận phần chỉnh sửa đó).
 
-Trong ảnh, ví dụ bạn muốn thêm 3 thông tin (1) (2) (3) vào bảng thông tin trong văn bản.
+Trong ảnh, ví dụ bạn muốn thêm 3 thông tin (1) (2) (3) vào bảng thông tin trong văn bản, bằng cách gõ text trực tiếp vào bảng.
+
+![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/google_docs/googledoc_gopy_addtext.png)
 
 **Tôi:** Nhận được email báo bạn góp ý chỉnh sửa trực tiếp. Tôi mở link, vào xem cụ thể chọn có chấp nhận gợi ý chỉnh sửa của bạn hay không.
 
 Nếu tôi chọn đồng ý, phần gợi ý của bạn sẽ được chấp nhận, văn bản gốc thay đổi theo chỉnh sửa của bạn. Nếu tôi chọn từ chối, phần gợi ý của bạn sẽ bị xóa khỏi hiển thị, văn bản gốc không có gì thay đổi.
 
-Trong ảnh, tôi đồng ý với góp ý thêm thông tin vào bảng dữ liệu, nhưng từ chối thêm thông tin ô ở giữa.
+Trong ảnh, tôi đồng ý với góp ý thêm thông tin vào bảng dữ liệu - (4) và (6), nhưng từ chối thêm thông tin ô ở giữa (5).
+
+![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/google_docs/googledoc_gopy_approve.png)
 
 **Bạn:** Nhận được email báo về lựa chọn của tôi đối với gợi ý của bạn. (Nếu bạn đang mở văn bản sẵn, bạn sẽ thấy văn bản hiển thị nội dung do tôi lựa chọn). Bạn nhìn thấy văn bản sau khi tôi hồi đáp các góp ý của bạn.
 
 Trong ảnh là văn bản gốc được thêm thông tin vào bảng dữ liệu. Ô chính giữa không có thông tin bạn đề xuất do tôi từ chối thêm nó.
 
+![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/google_docs/googledoc_gopy_approvedone.png)
+
 #### 
 
-Quá trình góp ý có thể được thực thi bởi bạn và nhiều người một lúc, kết thúc khi toàn bộ góp ý được giải quyết. Người cuối cùng chỉnh sửa và duyệt các góp ý để thay đổi văn bản gốc chỉ duy nhất là tôi - người sở hữu văn bản.
+Quá trình góp ý có thể được thực thi bởi bạn và **nhiều người một lúc**, kết thúc khi toàn bộ góp ý và đề xuất được giải quyết. Người cuối cùng chỉnh sửa và duyệt các góp ý để thay đổi văn bản gốc chỉ duy nhất là tôi - người sở hữu văn bản.
 
 **NOTE**: Ở bất cứ thời điểm nào tôi (người sở hữu) cũng có thể chỉnh sửa hoặc xóa bỏ quyền chia sẻ bằng cách vào lại giao diện chia sẻ và điều chỉnh lại.
 
@@ -160,14 +187,20 @@ Quá trình góp ý có thể được thực thi bởi bạn và nhiều ngư�
 
 Chọn **File** trong menu chính. Chọn tiếp **Print**
 
+![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/google_docs/googledoc_menu_file_print.png)
+
 #### 6.2. Đính kèm để gửi mail
 
 Chọn **File** trong menu chính. Chọn tiếp **Email as attachment**. Chọn định dạng file đính kèm, email gửi tới, nội dung email.
+
+![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/google_docs/googledoc_menu_file_email_attach.png)
 
 #### 6.3. Gửi mail thông báo tới những người liên quan
 
 Chức năng này hữu dụng cho một nhóm cùng chỉnh sửa và comment văn bản. Mỗi khi bạn muốn thông báo gì đó về văn bản chung:
 
 Chọn **File** trong menu chính. Chọn **Email collaborators**. Tích chọn những người được thông báo và thông tin bạn muốn thông báo. Các thành viên khác sẽ nhận được email về việc này.
+
+![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/google_docs/googledoc_menu_file_email_collaborators.png)
 
 # Finish. Happy working!
