@@ -34,6 +34,8 @@ Click vào biểu tượng hình vuông (mặt rubic) ở góc phải phía trê
 
 Đừng lo lắng với cái tên mới - **Google Drive**, nó đơn giản là tên gọi của dịch vụ lớn hơn, có chứa Google Doc mà ta sẽ mò tới sau đây.
 
+![](https://raw.githubusercontent.com/tungmeo/jutsu/blob/master/pics/google_docs/googledoc_step01_gdrive.png)
+
 #### Bước 4: Tạo Google Docs từ giao diện Google Drive.
 
 Bấm **New** ở góc trái trên, chọn **Google Docs**. Yeah, màn hình soạn thảo văn bản quen thuộc đã sẵn sàng.
