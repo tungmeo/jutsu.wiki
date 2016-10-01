@@ -40,6 +40,8 @@ Click vào biểu tượng hình vuông (mặt rubic) ở góc phải phía trê
 
 Bấm **New** ở góc trái trên, chọn **Google Docs**. Yeah, màn hình soạn thảo văn bản quen thuộc đã sẵn sàng.
 
+![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/google_docs/googledoc_new_gdoc.png)
+
 ## 2. Soạn thảo văn bản trên Google Docs
 
 Phần này là chuyên môn của bạn, hãy trổ tài. Giao diện soạn thảo theo tôi là gần gũi, chỉ có phần tiêu đề văn bản ở góc trái có vẻ khác với các phần mềm soạn thảo truyền thống, bạn đặt tên văn bản ở đó.
