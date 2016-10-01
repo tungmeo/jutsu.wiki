@@ -4,7 +4,7 @@ Bạn có kiến thức và sử dụng tốt dịch vụ email và công cụ s
 
 # Vấn đề
 
-1. Bạn soạn văn bản bằng Word rất đẹp đẽ, gửi cho đối tác. Anh ta dùng phiên bản Word khác, hoặc dùng hệ điều hành khác (Windows, MacOs), file bạn gửi bị lỗi format rất xấu xí trên máy anh ta, hóa ra bạn là người vô trách nhiệm.
+1. Bạn soạn văn bản bằng Word rất đẹp đẽ, gửi cho đối tác. Anh ta dùng phiên bản Word khác, hoặc dùng hệ điều hành khác (Windows, MacOs), file bạn gửi bị lỗi format rất xấu xí trên máy anh ta, hóa ra bạn là người cẩu thả, vô trách nhiệm.
 
 2. Bạn muốn xin ý kiến của mọi người về văn bản đã soạn. Bạn phải gửi cho từng người rồi nhận lại file, cẩn thận kiểm tra từng ý kiến, phản hồi và chọn lọc với từng người thật kĩ. Việc này quá tỉ mỉ và tốn thời gian.
 
