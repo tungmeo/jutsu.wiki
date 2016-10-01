@@ -93,15 +93,19 @@ Google Doc giúp bạn nhiều hơn thế. Đầu tiên, bạn hãy thực hiệ
 
 Các góp ý sẽ được thông báo tới bạn qua email có kèm đường link tới box hiển thị góp ý, được tổ chức rất khoa học để bạn trả lời comment. Để dễ hiểu, hãy cùng xem ví dụ.
 
-**Tôi** (người sở hữu) đã tạo văn bản này, nơi bất cứ ai cũng có thể góp ý. **Bạn** (người góp ý) hãy click vào nó với vai trò là người được xin ý kiến. Có hai kiểu góp ý:
+#### 5.0. Ví dụ chia sẻ comment văn bản
+
+**Tôi** (người sở hữu) đã tạo văn bản này, nơi bất cứ ai cũng có thể góp ý. **Bạn** (người góp ý) hãy click vào nó với vai trò là người được xin ý kiến. Tôi làm việc này bằng cách chia sẻ công khai và tùy chọn bạn có thể góp ý cho văn bản.
+
+Có hai dạng góp ý bạn có thể làm:
 
 #### 5.1. Bạn đánh dấu nội dung và đưa ra góp ý
 
-**Bạn**: Bôi đen phần muốn góp ý, bấm chọn biểu tượng Comment xuất hiện ở bên phải. Một ô ghi lời góp ý hiện ra. Bạn để lại góp ý của mình.
+**Bạn** (người góp ý): Bôi đen phần muốn góp ý, bấm chọn biểu tượng Comment xuất hiện ở bên phải. Một ô ghi lời góp ý hiện ra. Bạn để lại góp ý của mình.
 
-**Tôi**: Nhận được email thông báo bạn đã góp ý. Click mở văn bản từ link thông báo, hội thoại góp ý trên mở ra và tôi có thể trả lời bạn.
+**Tôi** (sở hữu văn bản): Nhận được email thông báo bạn đã góp ý. Click mở văn bản từ link thông báo, hội thoại góp ý trên mở ra và tôi có thể trả lời bạn.
 
-**Bạn**: Nhận được mail thông báo comment của bạn đã được trả lời. (Nếu bạn đang mở văn bản đó thì sẽ nhìn thấy trả lời của tôi luôn, như một công cụ chat). Bạn vào văn bản, tiếp tục góp ý và thảo luận.
+**Bạn**: Nếu bạn đang mở văn bản đó thì sẽ nhìn thấy trả lời của tôi luôn, như một công cụ chat. Bạn vào văn bản bất cứ lúc nào, tiếp tục góp ý và thảo luận. (Nếu tôi mờ bạn chỉnh sửa qua email, bạn sẽ nhận được email mỗi lần tôi trả lời comment của bạn).
 
 ...
 
