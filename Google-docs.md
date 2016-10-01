@@ -50,13 +50,13 @@ Chú ý: Nếu bạn trích xuất để gửi cho người khác, theo tôi nê
 
 ## 4. Chức năng chia sẻ
 
-Nếu bạn không sử dụng chức năng này, văn bản sẽ ở dạng riêng tư. Mỗi khi mở Google Drive bạn sẽ lại thấy nó.
+Nếu bạn không sử dụng chức năng này, văn bản sẽ ở dạng riêng tư. Mỗi khi [mở Google Drive](https://github.com/tungmeo/jutsu/wiki/Google-docs#b%C6%B0%E1%BB%9Bc-3-v%C3%A0o-google-drive) bạn sẽ lại thấy nó.
 
 Nếu sử dụng chia sẻ, nó đảm bảo người được chia sẻ cũng sẽ dùng giao diện Google Doc để xem văn bản, họ sẽ nhìn thấy chính xác format như trên máy tính của bạn.
 
 Bấm biểu tượng **Chia sẻ** ở góc phải để tùy chọn chia sẻ văn bản tới bạn bè và cho phép họ làm gì với văn bản của bạn.
 
-Có hai kiểu chia sẻ chính: cho một số người bạn chỉ định, hoặc công khai (cho tất cả). Với mỗi kiểu sẽ có tùy chọn là người được chia sẻ sẽ có quyền làm gì với văn bản của bạn (đọc, chỉnh sửa hay góp ý).
+Có hai kiểu chia sẻ chính: chia sẻ với một số người bạn chỉ định (qua email), hoặc công khai (tất cả mọi người). Với mỗi kiểu sẽ có tùy chọn về việc người được chia sẻ sẽ có quyền làm gì với văn bản của bạn (đọc, chỉnh sửa hay góp ý).
 
 ### 4.1. Chia sẻ với một số người nhất định
 
@@ -84,11 +84,11 @@ Phần phía dưới vẫn hỗ trợ bạn thêm email của bạn bè, họ s�
 
 #### Phân quyền cho người được chia sẻ
 
-Trong giao diện chia sẻ công khai, cột đầu tiên ở phần link chia sẻ chính là tùy chọn phân quyền. Tôi đã nhắc tới các tùy chọn phân quyền này ở trên: Người được chia sẻ (hoặc vào đường link chia sẻ) có thể **Chỉnh sửa**, **Góp ý** hay **Chỉ đọc** - tùy theo bạn cài đặt.
+Trong giao diện chia sẻ công khai, cột đầu tiên ở phần link chia sẻ chính là tùy chọn phân quyền. Tôi đã nhắc tới các tùy chọn phân quyền này [ở trên](https://github.com/tungmeo/jutsu/wiki/Google-docs#ph%C3%A2n-quy%E1%BB%81n-cho-ng%C6%B0%E1%BB%9Di-%C4%91%C6%B0%E1%BB%A3c-chia-s%E1%BA%BB): Người được chia sẻ (hoặc vào đường link chia sẻ) có thể **Chỉnh sửa**, **Góp ý** hay **Chỉ đọc** - tùy theo bạn cài đặt.
 
-Phần phía dưới ô nhập email cũng có phần phân quyền như ở trên. Phần này có ý nghĩa là những người có email được chỉ định sẽ được phân quyền khác biệt so với những người được chia sẻ bằng đường link.
+Phần phía dưới ô nhập email cũng có phần phân quyền như ở trên. Phần này có ý nghĩa là những người có email được chỉ định có thể được phân quyền khác biệt so với những người được chia sẻ qua đường link.
 
-Ví dụ. Văn bản của tôi chia sẻ công khai ở dạng đường link này. Bạn sẽ **chỉ đọc** mà không làm gì khác được, còn người sở hữu email nhi@email.com thì có quyền **chỉnh sửa** văn bản của tôi.
+Ví dụ. Văn bản của tôi chia sẻ công khai ở dạng [đường link này](https://docs.google.com/document/d/15agTOD5jjCF8n_xeUvz1XeyFLFY9SeQcjrYDp4QiGqY/edit?usp=sharing). Click vào đi, bạn sẽ **chỉ đọc** mà không làm gì khác được, còn người sở hữu email nhi@email.com thì có quyền **chỉnh sửa** văn bản của tôi.
 
 #### 
 
@@ -98,13 +98,19 @@ Tóm lại, chức năng chia sẻ giúp mọi người có thể xem văn bản
 
 Đây là chức năng cực kì hữu ích cho làm việc nhóm. Nó giải quyết nhu cầu sau: bạn muốn bạn bè đồng nghiệp góp ý vào văn bản của bạn, sau đó thu thập các góp ý này để hoàn thiện văn bản một cách nhanh nhất.
 
-Google Doc giúp bạn nhiều hơn thế. Đầu tiên, hãy thực hiện chia sẻ văn bản của bạn tới bạn bè (hoặc để công khai), phân quyền góp ý cho họ (**Can comment**). Bạn bè của bạn sẽ nhận được email mời góp ý cho văn bản. Khi họ click chọn đồng ý góp ý, văn bản của bạn sẽ như một chat box để tất cả cùng comment vào các phần khác nhau.
+Google Doc giúp bạn nhiều hơn thế.
+
+Đầu tiên, hãy thực hiện [chia sẻ văn bản](https://github.com/tungmeo/jutsu/wiki/Google-docs#4-ch%E1%BB%A9c-n%C4%83ng-chia-s%E1%BA%BB) của bạn tới [bạn bè](https://github.com/tungmeo/jutsu/wiki/Google-docs#41-chia-s%E1%BA%BB-v%E1%BB%9Bi-m%E1%BB%99t-s%E1%BB%91-ng%C6%B0%E1%BB%9Di-nh%E1%BA%A5t-%C4%91%E1%BB%8Bnh) (hoặc chia sẻ [công khai](https://github.com/tungmeo/jutsu/wiki/Google-docs#42-chia-s%E1%BA%BB-c%C3%B4ng-khai)), [phân quyền](https://github.com/tungmeo/jutsu/wiki/Google-docs#ph%C3%A2n-quy%E1%BB%81n-cho-ng%C6%B0%E1%BB%9Di-%C4%91%C6%B0%E1%BB%A3c-chia-s%E1%BA%BB) góp ý cho họ (**Can comment**).
+
+Bạn bè của bạn sẽ nhận được email mời góp ý cho văn bản. Khi họ click chọn đồng ý góp ý, văn bản của bạn sẽ như một chat box để tất cả cùng comment vào các phần khác nhau.
 
 Các góp ý sẽ được thông báo tới bạn qua email có kèm đường link tới box hiển thị góp ý, được tổ chức rất khoa học để bạn trả lời comment. Để dễ hiểu, hãy cùng xem ví dụ.
 
 #### 5.0. Ví dụ chia sẻ comment văn bản
 
-**Tôi** (người sở hữu) đã tạo văn bản này, nơi bất cứ ai cũng có thể góp ý. **Bạn** (người góp ý) hãy click vào nó với vai trò là người được xin ý kiến. Tôi làm việc này bằng cách chia sẻ công khai và tùy chọn bạn có thể góp ý cho văn bản.
+**Tôi** (người sở hữu) tạo [văn bản này](https://docs.google.com/document/d/1HXtspyVKzRXvDexpyY82shvkZFHmDR0Jl4lt50s4uTQ/edit?usp=sharing), tôi đã tùy chọn bất cứ ai cũng có thể góp ý.
+
+**Bạn** (người góp ý) hãy click vào nó với vai trò là người được xin ý kiến. Tôi làm việc này bằng cách chia sẻ công khai và tùy chọn bạn có thể góp ý cho văn bản.
 
 Có hai dạng góp ý bạn có thể làm:
 
