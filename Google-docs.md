@@ -68,6 +68,8 @@ Có hai kiểu chia sẻ chính: chia sẻ với một số người bạn chỉ
 
 ### 4.1. Chia sẻ với một số người nhất định
 
+Kiểu chia sẻ này thường dành cho nhóm. Thường dùng phân quyền được chỉnh sửa hoặc được comment (xem kĩ hơn ở dưới)
+
 #### Chia sẻ
 
 Từ giao diện chia sẻ, nhập vào một hoặc nhiều email của người bạn muốn chia sẻ. Họ sẽ nhận được email chứa đường link để mở được văn bản Google Doc của bạn.
@@ -88,9 +90,11 @@ Ngay bên phải ô nhập email là tùy chọn phân quyền. Có 3 tùy chọ
 
 ### 4.2. Chia sẻ công khai
 
+Kiểu chia sẻ này thường dành cho tài liệu công khai để tiện tra cứu. Phân quyền thường dùng là quyền chỉ được đọc - xem thêm ở dưới.
+
 #### Chia sẻ
 
-Từ giao diện chia sẻ, bấm **Get sharable link** ở góc phải. Đường link trong ảnh chính là link mà bạn có thể chia sẻ tới bạn bè. Chú ý đó là đường link chia sẻ công khai. Hãy gửi nó cho bạn bè bằng bất cứ kênh liên lạc  nào (tất nhiên họ sẽ cần gmail để vào Google Doc).
+Từ giao diện chia sẻ, bấm **Get sharable link** ở góc phải. Đường link trong ảnh chính là link mà bạn có thể chia sẻ tới bạn bè. Chú ý đó là đường link chia sẻ công khai. Hãy gửi nó cho bạn bè bằng bất cứ kênh liên lạc  nào.
 
 Phần phía dưới vẫn hỗ trợ bạn thêm email của bạn bè, họ sẽ nhận được email chứa đường link chia sẻ nếu bạn chốt chọn cách chia sẻ trong form hiển thị.
 
