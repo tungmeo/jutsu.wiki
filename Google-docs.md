@@ -1,6 +1,6 @@
 # Đối tượng
 
-Bạn có kiến thức và sử dụng tốt dịch vụ email và công cụ soạn thảo văn bản nào đó. Bạn gặp khó khăn trong việc chia sẻ và đồng bộ văn bản với người khác.
+Bạn có kiến thức và sử dụng tốt dịch vụ email và công cụ soạn thảo văn bản nào đó. Bạn gặp khó khăn trong việc chia sẻ và đồng bộ lại văn bản sau khi nhận các file phản hồi từ người khác.
 
 # Vấn đề
 
