@@ -22,10 +22,10 @@ Bạn có kiến thức và sử dụng tốt dịch vụ email và công cụ s
 
  - Bước 1: Đăng ký một email của google (gmail). Tôi sẽ không tập trung vào bước này, hãy xem chi tiết [hướng dẫn của Google](https://accounts.google.com/SignUp).
 
- - Bước 2: Đăng nhập gmail, vào Google Drive. 
+ - Bước 2: Đăng nhập gmail. 
 Nếu bạn đăng nhập gmail lần đầu, có thể sẽ có vài thủ tục nhập gia, hãy tự đi qua nó, rất dễ thôi. Rất nhanh chóng bạn sẽ tới màn hình hiển thị email.
 
- - Bước 3: Click vào biểu tượng hình vuông (mặt rubic) ở góc phải phía trên, gần vị trí hình đại diện. Sau đó chọn click biểu tượng Google Drive. Đừng lo lắng với cái tên mới - **Google Drive**, nó đơn giản là tên gọi của dịch vụ lớn hơn, có chứa Google Doc mà ta sẽ mò tới sau đây.
+ - Bước 3: Vào Google Drive. Click vào biểu tượng hình vuông (mặt rubic) ở góc phải phía trên, gần vị trí hình đại diện. Sau đó chọn click biểu tượng Google Drive. Đừng lo lắng với cái tên mới - **Google Drive**, nó đơn giản là tên gọi của dịch vụ lớn hơn, có chứa Google Doc mà ta sẽ mò tới sau đây.
 
  - Bước 4: Tạo Google Doc từ giao diện Google Drive. Bấm **New** ở góc trái trên, chọn **Google Docs**. Yeah, màn hình soạn thảo văn bản quen thuộc đã sẵn sàng.
 
