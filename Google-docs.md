@@ -46,6 +46,8 @@ Bấm **New** ở góc trái trên, chọn **Google Docs**. Yeah, màn hình so�
 
 Phần này là chuyên môn của bạn, hãy trổ tài. Giao diện soạn thảo theo tôi là gần gũi, chỉ có phần tiêu đề văn bản ở góc trái có vẻ khác với các phần mềm soạn thảo truyền thống, bạn đặt tên văn bản ở đó.
 
+(Nếu bạn có một văn bản có sẵn, hãy vào **File**, chọn **Open**, thực hiện updload để văn bản hiển thị vào giao diện của Google Docs)
+
 ![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/google_docs/googledoc_soan_thao.png)
 
 ## 3. Trích xuất ra file văn bản, download về máy tính.
