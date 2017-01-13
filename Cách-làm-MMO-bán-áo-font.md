@@ -11,8 +11,8 @@ Chú ý chọn màu khác nhau nếu design cho các loại áo màu khác nhau
 #### 3. Export ảnh (jpg/png/jpeg) măt trước + mặt sau
 Độ phân giải lớn cho việc in áo font (khoảng 4Kx4K)
 
-#### 4. Tạo ảnh 800x600 mô tả design
-Dùng để chạy quảng cáo. Nếu design cả 2 mặt thì ảnh gồm 2 mặt
+#### 4. Tạo 01 ảnh 800x600 mô tả design
+Dùng để chạy quảng cáo. Nếu design cả 2 mặt áo thì ảnh này chứa cả 2 mặt áo
 
 ## C. Lập fanpage facebook
 
