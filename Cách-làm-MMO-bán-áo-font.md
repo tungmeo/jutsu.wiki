@@ -4,13 +4,15 @@
 
 Chú ý chọn màu khác nhau nếu design cho các loại áo màu khác nhau
 
-#### Tạo design mặt trước
+#### 1. Tạo design mặt trước
 
-#### Tạo design mặt sau (optional)
+#### 2. Tạo design mặt sau (optional)
+
+#### 3. Export ảnh (jpg/png/jpeg) măt trước + mặt sau
+Độ phân giải lớn cho việc in áo font (khoảng 4Kx4K)
 
 #### Tạo ảnh 800x600 mô tả design
-
-Nếu design cả 2 mặt thì ảnh gồm 2 mặt
+Dùng để chạy quảng cáo. Nếu design cả 2 mặt thì ảnh gồm 2 mặt
 
 ## Lập fanpage facebook
 
