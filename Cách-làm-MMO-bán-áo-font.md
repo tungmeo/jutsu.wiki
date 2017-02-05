@@ -4,12 +4,14 @@
 
 Chú ý chọn màu khác nhau nếu design cho các loại áo màu khác nhau
 
+Design cho tối đa 4-5 màu áo.
+
 #### 1. Tạo design mặt trước
 
 #### 2. Tạo design mặt sau (optional)
 
-#### 3. Export ảnh (jpg/png/jpeg) măt trước + mặt sau
-Độ phân giải lớn cho việc in áo font (khoảng 4Kx4K)
+#### 3. Export file thiết kế (eps/ai/pdf hoặc jpg/png/jpeg) măt trước + mặt sau
+File 3-5M
 
 #### 4. Tạo 01 ảnh 800x600 mô tả design
 Dùng để chạy quảng cáo. Nếu design cả 2 mặt áo thì ảnh này chứa cả 2 mặt áo
