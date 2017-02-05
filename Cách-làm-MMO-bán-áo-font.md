@@ -18,6 +18,6 @@ Dùng để chạy quảng cáo. Nếu design cả 2 mặt áo thì ảnh này c
 
 ## C. Lập fanpage facebook
 
-Share ảnh, trong description và post text có link dẫn tới mua hàng.
+Share ảnh, trong description và post text có link dẫn tới mua hàng. Link nên để dạng shorten url
 
 ## D. Theo dõi chiến dịch bán và quảng cáo
