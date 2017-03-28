@@ -3,7 +3,7 @@
 
 
 
-### Bước 1: Nhận task.
+## Bước 1: Nhận task.
 
  - Tại một thời điểm, người được assign task được gọi là **implementer**.
 
@@ -14,7 +14,7 @@
 
 
 
-### Bước 2: Làm rõ thông tin/lý do của task.
+## Bước 2: Làm rõ thông tin/lý do của task.
 
 Cần làm rõ: **Làm hay không. Làm thì theo solution nào?**.
 
@@ -25,7 +25,7 @@ Cần làm rõ: **Làm hay không. Làm thì theo solution nào?**.
 
 
 
-### Bước 3: Thỏa thuận giải pháp kèm cam kết deadline
+## Bước 3: Thỏa thuận giải pháp kèm cam kết deadline
 
 Cần đạt được: **SOLUTION = METHOD + DEADLINE**
 
@@ -36,7 +36,7 @@ Cần đạt được: **SOLUTION = METHOD + DEADLINE**
 
 
 
-### Bước 4: Set deadline cho task.
+## Bước 4: Set deadline cho task.
 
  - Implementer **ghi lại METHOD** sẽ thực hiện và **set DEADLINE**. Sang **bước 5**
 
@@ -45,7 +45,7 @@ Cần đạt được: **SOLUTION = METHOD + DEADLINE**
 
 
 
-### Bước 5: Implementer hoàn thành task.
+## Bước 5: Implementer hoàn thành task.
 
  - Implementer thực hiện theo cách của mình. **Khuyến khích ghi lại các bước đã làm**. Sang **bước 6** khi hoàn thành.
 
@@ -54,13 +54,13 @@ Cần đạt được: **SOLUTION = METHOD + DEADLINE**
 
 
 
-### Bước 6: Bàn giao task cho người tạo (author)
+## Bước 6: Bàn giao task cho người tạo (author)
 
  - Implementer giao lại task cho author. Sang **bước 7**.
 
 
 
 
-### Bước 7: Author close task.
+## Bước 7: Author close task.
 
  - Nếu có thay đổi ảnh hưởng tới deadline, **ghi lại lý do, quay lại bước 3**.
