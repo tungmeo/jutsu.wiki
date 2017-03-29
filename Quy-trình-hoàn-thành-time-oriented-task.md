@@ -1,6 +1,6 @@
 # Time-oriented task processing.
 
-
+![](https://raw.githubusercontent.com/tungmeo/jutsu/master/pics/time-oriented-flow-crop.png)
 
 
 ## Bước 1: Nhận task.
