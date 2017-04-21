@@ -21,7 +21,7 @@ tao tai khoan icloud
 
 - Tạo mật khẩu cho tài khoản của bạn. Bạn sẽ phải tạo một mật khẩu có chữ in hoa, chữ thường và số, cũng có thể thêm ký tự đặc biệt khác nhưng 3 yêu cầu trên là bắt buộc. Nhập mật khẩu vào 2 dòng rồi nhấn chọn Tiếp theo. Lựa chọn câu hỏi bảo mật. Bạn sẽ phải lựa chọn và trả lời cho 3 câu hỏi bảo mật. Hãy nhớ những câu hỏi và câu trả lời đó phòng trừ lúc bạn quên mật khẩu. Nó sẽ giúp bạn lấy lại mật khẩu. Nhấn Tiếp theo để đi tiếp.
 
-![http://i.9mobi.vn/cf/images/2016/1/tvm/tao-tai-khoan-icloud-4.jpg]
+![](http://i.9mobi.vn/cf/images/2016/1/tvm/tao-tai-khoan-icloud-4.jpg)
 
 **Lưu ý: **Bạn không được trả lời giống nhau cho 3 câu hỏi. Cẩn thận hơn bạn hãy viết ra giấy hoặc ghi, lưu trữ lại các câu hỏi bí mật mà mình trả lời ở phần trên.
 
